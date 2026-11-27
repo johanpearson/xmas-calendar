@@ -1,0 +1,445 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julkalendern 2026 inkop//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Julkalendern: inköp och förberedelser
+X-WR-TIMEZONE:Europe/Stockholm
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:04c777573c04daab185ffcfff57ddbd4@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:🎁 Julkalender: INKÖP – Fredag 27/11 (idag)
+DESCRIPTION:Handla idag medan Elin jobbar:\n• Adventsljusstake (om ni sak
+ nar) + 4 adventsljus + extra ljus i reserv (lucka 29/11\, 6/12\, 13/12\, 2
+ 0/12). Första ljuset ska tändas på söndag\n• Tändstickor/tändare (
+ lucka 29/11)\n• Kattgodis till Hiro (lucka 4/12). Hiro-kalas\n• Något
+  gott till köket: chokladkaka\, kakor\, fika (tårta/bakelse köper du he
+ llre torsdag 3/12) (lucka 4/12). Elin ska hitta något gott i köket på m
+ orgonen\n• Rött garn / röd tråd / rött snöre\, gärna 2–3 nystan 
+ eller rullar (lucka 5/12 (jakt) och 6/12). De 'röda trådarna' som göms 
+ 4/12 och behövs 6/12\n• JULKLAPPEN till 24/12: beställ/köp NU (levera
+ nstid\, Black Friday) (lucka 24/12). Gissar VR-headset/liknande utifrån r
+ amsan. Rätta mig\n• Batterier + ev. extra ljusslinga till granen (lucka
+  1/12). Granen kommer ner från vinden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52e94dc50b1c15b740cacd8387f066fb@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261204T093000
+DTEND;TZID=Europe/Stockholm:20261204T110000
+SUMMARY:🎁 Julkalender: INKÖP – Fredag 4/12
+DESCRIPTION:Handla idag medan Elin jobbar:\n• Lussekatter\, frysta (eller
+  baka själv)\, ca 6–8 st (lucka 6/12). 'Gul som solen men föds i ugnen
+ '. Tina på lördagskvällen\n• Tomteluvor/enkel rekvisita till fotot (o
+ m ni saknar) (lucka 7/12). Fotodag\, årets julkort\n• Godis/något söt
+ t att gömma (lucka 9/12). Göms 8/12 kväll\n• Brun barnfärg (vattenba
+ serad)\, vitt papper (A4/A3)\, röd tusch/penna\, våtservetter (lucka 11/
+ 12). Handavtryck: Sagas hand blir ren\n• Kolla att julklappen har kommit
+  / spåra leveransen (lucka 24/12)\n• Julkort: bestäm tryckeri och best
+ äll senast ca 8–9/12 efter fotodagen (lucka 7/12). Valfritt\, räkna me
+ d leveranstid
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Julkalender: INKÖP – Fredag 4/12
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c1dea2e51db5c92fc8482796aa00a4b@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261211T093000
+DTEND;TZID=Europe/Stockholm:20261211T110000
+SUMMARY:🎁 Julkalender: INKÖP – Fredag 11/12
+DESCRIPTION:Handla idag medan Elin jobbar:\n• Lucia: lussekatter (frysta 
+ idag\, eller färska lördag 12/12)\, saffran om du bakar (lucka 13/12). E
+ lin och Johan lussar Marie och Saga\n• Lucia: LED-ljus/ljuskrona\, vita 
+ plagg\, glitter eller band\, kaffe\, pepparkakor (lucka 13/12). Kolla vad 
+ ni redan har\n• Pepparkakor + julmust (kyl!) + ev. popcorn (lucka 16/12)
+ . Julfilmskvällen\n• Kakao/choklad\, marshmallows och pepparkaksgubbar 
+ (min gissning på gåtan) (lucka 15/12). Gåtan: mörk\, varm\, gubbar och
+  vita små stenar. Rätta mig\n• Något som håller värmen: filt\, myss
+ trumpor\, värmekudde eller liknande (lucka 17/12). Göms 16/12\n• Glög
+ g (1–2 flaskor)\, mandel och russin\, pepparkakor (lucka 19/12 och 20/12
+ ). Glöggen göms 18/12\n• Termos (om ni saknar en riktig)\, muggar\, ev
+ . handvärmare (lucka 19/12\, 20/12)
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Julkalender: INKÖP – Fredag 11/12
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d3f89e2569c158bb28e242d60ebe0405@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261218T093000
+DTEND;TZID=Europe/Stockholm:20261218T110000
+SUMMARY:🎁 Julkalender: INKÖP – Fredag 18/12
+DESCRIPTION:Handla idag medan Elin jobbar:\n• Värmeljus\, 50–100 st\, 
+ samt ljusstakar/lyktor (lucka 21/12). Årets mörkaste dag\n• Mörk chok
+ lad/kakao\, mjölk eller havredryck\, grädde\, marshmallows (lucka 22/12)
+ . Varm choklad\n• Fotkräm eller massageolja + handduk att värma (lucka
+  22/12). Fotmassage\n• Bingolotto: lotter/ev. spelkvitto\, tipsa dig sj
+ älv om sändningstid (lucka 23/12). Kolla hur/var de köps och sista dag\
+ n• Uppesittarkväll: snacks\, ost\, chark\, nötter\, godis\, dryck (jul
+ must\, glögg\, öl). Räkna Elins mamma + syskon (lucka 23/12). Färskvar
+ or köps tisdag 22/12\n• Presentpapper\, rosett\, tejp\, etikett (och ba
+ tterier om klappen behöver) (lucka 24/12)
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Julkalender: INKÖP – Fredag 18/12
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5578ca924ea6b592a25e9b15b4add2ac@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261128T190000
+DTEND;TZID=Europe/Stockholm:20261128T192000
+SUMMARY:🎄 Julkalendern: allt klart inför 1:a advent
+DESCRIPTION:För lucka 29/11.\n• Är appen installerad på Elins telefon 
+ och ligger på hemskärmen? Testa att lucka 29/11 öppnas.\n• Ljusstaken
+  framme med ljus.\n• Se till att vinden går att nå inför 1/12 (granen
+ ).
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Julkalendern: allt klart inför 1:a advent
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:817429c484962c03abad33dbd3f8de85@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261129T100000
+DTEND;TZID=Europe/Stockholm:20261129T101500
+SUMMARY:🎄 Boka bord/barnvakt inför festen 12/12
+DESCRIPTION:För lucka 12/12.\nLucka 12/12: 'Ikväll är det fest. Saga är
+  i trygga händer\, bara ni två.' Är bord och barnvakt/övernattning bok
+ at? Boka nu om inte.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Boka bord/barnvakt inför festen 12/12
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f88ae2f746f86cdcde3f817682290728@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261130T203000
+DTEND;TZID=Europe/Stockholm:20261130T204500
+SUMMARY:🎄 Förbered lucka 1/12: vinden och granen
+DESCRIPTION:För lucka 1/12.\nKolla att vinden går att komma upp på och a
+ tt kartongen med granen är lätt att nå. Ljusslinga och batterier klara.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Förbered lucka 1/12: vinden och granen
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7b7851c70b89ba6e8a53458af9a452fb@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261202T203000
+DTEND;TZID=Europe/Stockholm:20261202T204500
+SUMMARY:🎄 Kolla lucka 3/12: ska något ligga i översta lådan?
+DESCRIPTION:För lucka 3/12.\nRamsan säger 'Upp till översta lådan nu Sa
+ ga når'. Ska något läggas i en översta låda\, eller är det bara en r
+ amsa? Fixa det i så fall ikväll.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Kolla lucka 3/12: ska något ligga i översta lådan?
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22d9f099766bbd26108c6728053e7218@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261203T203000
+DTEND;TZID=Europe/Stockholm:20261203T205000
+SUMMARY:🎄 Hiro-kalas: ställ fram något gott i köket
+DESCRIPTION:För lucka 4/12.\n• Köp färsk tårta/bakelse idag om du vil
+ l ha en.\n• Ställ fram något gott i köket + kattgodis till Hiro.\n•
+  Gör det när Elin inte ser.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Hiro-kalas: ställ fram något gott i köket
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:579837b5433a91208cdc43f3bbf5d8a6@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261204T203000
+DTEND;TZID=Europe/Stockholm:20261204T205000
+SUMMARY:🎄 GÖM de röda trådarna (lucka 5/12)
+DESCRIPTION:För lucka 5/12.\nGöm det röda garnet/trådarna i huset så a
+ tt Elin hittar dem imorgon. Förbered en ledtråd om du behöver. Trådarn
+ a behövs 6/12.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 GÖM de röda trådarna (lucka 5/12)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:14ee5e2e9ef01685765dcc4bea4ccf08@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261205T203000
+DTEND;TZID=Europe/Stockholm:20261205T204500
+SUMMARY:🎄 Lussekatter framme till 2:a advent (6/12)
+DESCRIPTION:För lucka 6/12.\nTa upp lussekatterna ur frysen. Ljusstaken: 2
+  ljus ska tändas imorgon. Röda trådarna ska finnas till hands.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Lussekatter framme till 2:a advent (6/12)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ada2db2a6f821e133e1db83386669238@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261206T203000
+DTEND;TZID=Europe/Stockholm:20261206T204500
+SUMMARY:🎄 Fotodag imorgon: ladda kameran\, lägg fram rekvisita
+DESCRIPTION:För lucka 7/12.\nLadda telefon/kamera\, ta fram tomteluvor/kl
+ äder till Saga. Julkortet beställs senast 8–9/12.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Fotodag imorgon: ladda kameran\, lägg fram rekvisita
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a1e97e0924ae6acd085e4ec0df45599@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261208T203000
+DTEND;TZID=Europe/Stockholm:20261208T205000
+SUMMARY:🎄 GÖM något sött (lucka 9/12)
+DESCRIPTION:För lucka 9/12.\nGöm godiset någonstans i huset. Gör det ef
+ ter att Elin gått och lagt sig eller när hon inte ser.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 GÖM något sött (lucka 9/12)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f7605c84a7110b181a6c06470bf4cab9@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261210T203000
+DTEND;TZID=Europe/Stockholm:20261210T204500
+SUMMARY:🎄 Handavtryck: lägg fram färg\, papper och våtservetter
+DESCRIPTION:För lucka 11/12.\nBrun barnfärg\, vitt papper\, röd tusch\, 
+ våtservetter. Skydda bordet.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Handavtryck: lägg fram färg\, papper och våtservetter
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:164f8b86dfe1cbb800d708658347a188@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261211T203000
+DTEND;TZID=Europe/Stockholm:20261211T204500
+SUMMARY:🎄 Fest imorgon: Saga packad och klar
+DESCRIPTION:För lucka 12/12.\nKolla att Saga har packat (nattkläder\, gos
+ edjur)\, att det är bestämt hur hon kommer dit\, att bordet är bokat oc
+ h att något fint finns att ta på.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Fest imorgon: Saga packad och klar
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:82cc178cd0305141211534a11c428101@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261212T120000
+DTEND;TZID=Europe/Stockholm:20261212T123000
+SUMMARY:🎄 Lussekatter + lussepaket för 13/12
+DESCRIPTION:För lucka 13/12.\nBaka eller köp färska lussekatter. Packa i
+  en väska: ljus/LED-krona\, kaffe\, pepparkakor\, lussekatter. Det blir e
+ n sen kväll\, så gör det klart redan nu.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Lussekatter + lussepaket för 13/12
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c8d3cb7431de07fc46d6343c8c139f50@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261214T203000
+DTEND;TZID=Europe/Stockholm:20261214T204500
+SUMMARY:🎄 Lucka 15/12: gåtan\, ska något stå framme?
+DESCRIPTION:För lucka 15/12.\nGåtan handlar (gissar) om varm choklad. Beh
+ över något stå framme till imorgon\, t.ex. kakao\, mugg eller marshmall
+ ows?
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Lucka 15/12: gåtan\, ska något stå framme?
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:41b7a3a6ec12a718837e5493420d225d@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261216T150000
+DTEND;TZID=Europe/Stockholm:20261216T152000
+SUMMARY:🎄 GÖM värmeprylen (lucka 17/12) innan filmkvällen
+DESCRIPTION:För lucka 17/12.\nGöm 'något som håller värmen' medan Elin
+  är på jobb eller innan hon kommer hem. Ikväll är det julfilm\, så g
+ ör det före.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 GÖM värmeprylen (lucka 17/12) innan filmkvällen
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:11d4d4ad736162e606481aa9e703dab2@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261216T170000
+DTEND;TZID=Europe/Stockholm:20261216T172000
+SUMMARY:🎄 Fixa julfilmskvällen: pepparkakor och julmust
+DESCRIPTION:För lucka 16/12.\nStäll julmusten kallt\, lägg fram pepparka
+ kor\, välj film. Börja när Saga har somnat.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Fixa julfilmskvällen: pepparkakor och julmust
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5f9e502448606014b3dfc79e1282bc69@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261218T203000
+DTEND;TZID=Europe/Stockholm:20261218T205000
+SUMMARY:🎄 GÖM glöggen (lucka 19/12) + gör termosen klar
+DESCRIPTION:För lucka 19/12.\nGöm glöggflaskan (och ev. termosen). Förb
+ ered ledtråd: 'Ö:et i ordet'. Tänk igenom reservplan för 20/12.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 GÖM glöggen (lucka 19/12) + gör termosen klar
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d409aec6262c58e2e3525af1c90c1cf6@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261219T180000
+DTEND;TZID=Europe/Stockholm:20261219T181500
+SUMMARY:🎄 Kolla vädret + packa inför 20/12
+DESCRIPTION:För lucka 20/12.\nAppen väljer plan A/B efter vädret. Packa 
+ termos med glögg\, muggar\, pepparkakor\, mössor och vantar. Regn/kallt 
+ = julfilm\, ljus och glögg hemma.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Kolla vädret + packa inför 20/12
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d5a2215c32fccb983ea51f3a4149760@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261220T203000
+DTEND;TZID=Europe/Stockholm:20261220T204500
+SUMMARY:🎄 Solståndet imorgon: ställ ut ljusen
+DESCRIPTION:För lucka 21/12.\nStäll fram 50–100 värmeljus och ljusstak
+ ar så att det går fort imorgon. Tändare. Släck lamporna när det blir 
+ mörkt.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Solståndet imorgon: ställ ut ljusen
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2f65293a9801742af80465c6e6c13b3@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261221T203000
+DTEND;TZID=Europe/Stockholm:20261221T204500
+SUMMARY:🎄 Varm choklad och fotmassage imorgon
+DESCRIPTION:För lucka 22/12.\nKolla att kakao/choklad\, mjölk\, marshmall
+ ows\, fotkräm och handduk finns. Förbered bara det som inte syns.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Varm choklad och fotmassage imorgon
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a1cc0496d4d9bdd030b1c7dbec3df7b4@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261222T100000
+DTEND;TZID=Europe/Stockholm:20261222T110000
+SUMMARY:🎄 Handla färskvaror till uppesittarkväll
+DESCRIPTION:För lucka 23/12.\nOst\, chark\, snacks\, dryck\, fika till Eli
+ ns mamma och syskon. Elin är på jobb\, så handla idag. Bingolotto-lotte
+ rna också.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Handla färskvaror till uppesittarkväll
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:643307f73275d90000d9bc1171daed36@julkalender2026
+DTSTAMP:20261127T120000Z
+DTSTART;TZID=Europe/Stockholm:20261223T213000
+DTEND;TZID=Europe/Stockholm:20261223T220000
+SUMMARY:🎄 Julklappen: slå in och lägg fram till julafton
+DESCRIPTION:För lucka 24/12.\nSlå in klappen (papper\, rosett\, etikett)\
+ , ladda/ställ in om det behövs. Ställ den dolt tills Elin gått och lag
+ t sig.
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 Julklappen: slå in och lägg fram till julafton
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
